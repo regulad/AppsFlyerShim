@@ -81,6 +81,12 @@ loaded in <app>; AppsFlyerUtils=AppsFlyerUtils isJailbroken=0 jbAdv=1 vpn=1
 the app trusted AppsFlyer. If they don't, the app has its own detection and needs more than
 this tweak.
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the models Claude Opus 4.8 and Claude Opus 5.5 was used to accelerate
+the iteration of this project.
+
 ## License
 
 AGPLv3. See [LICENSE](LICENSE).
